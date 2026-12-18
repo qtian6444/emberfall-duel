@@ -12,6 +12,11 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
+// Emberfall Duel hand-in: copies the static card game and its screenshots to the output
+// directory and writes the dossier the judge reads.
+const ENTRY_TITLE = 'Emberfall Duel';
+console.log(`Handing in ${ENTRY_TITLE}: flame, tide, thorn and star, first to 0 life falls.`);
+
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
